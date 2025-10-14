@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width:100%;
+
+}
+section{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    background-color: black;
+    
+}
+.main{
+    height: 600px;
+    width: 1000px;
+    background-color: rgba(255, 255,255, 0.3);
+    backdrop-filter: blur(10px);
+    display: grid;
+    gap: 10px;
+    grid-template-columns: 40%  1fr 1fr 1fr ;
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-template-areas: "left top top top"
+                         "left top top top"
+                         "left bottom-left bottom-middle bottom-right";
+    padding: 10px;
+    border: 1px solid white;
+    border-radius: 10px;
+   
+
+}
+
+.left{
+    
+    grid-area: left;
+   background-image: url(https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1966);
+   background-size: cover;
+   background-position: center;
+   border-radius: 10px;
+  
+   
+}
+.top{
+    grid-area: top;
+    background-image: url(https://images.unsplash.com/photo-1501785888041-af3ef285b470?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=2070);
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    
+}
+.bottom-left{
+    grid-area: bottom-left;
+    background-image: url(https://images.unsplash.com/photo-1649202656747-6ccb81f656dd?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1074);
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+   
+}
+.bottom-right{
+    grid-area: bottom-middle;
+    background-image: url(https://images.unsplash.com/photo-1717882637709-bec53b12e434?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=913);
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+   
+}
+.bottom-middle{
+    grid-area: bottom-right;
+    background-image: url(https://images.unsplash.com/photo-1669115656154-9a3e17203fd8?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1076);
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+}
